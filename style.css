@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+background-color: #ECECEC;
+font-family: "Roboto", sans-serif;
+margin: 0; 
+margin-right: 215px;
+margin-left: 215px;
+}
+
+.title-block-heading {
+    font-size: 44px;
+    line-height: 60px;
+}
+
+/* коофіцієнт line-height - 3,75 */
+
+.web-text {
+    color: #2196F3;
+}
+
+
+header {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+}
+
+.header-list1 {
+font-family: "Raleway", sans-serif;
+font-size: 26px;
+font-weight: bold;
+color: #212121;
+margin-right: 93px;
+}
+
+.header-list2 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 51px;
+}
+
+.header-list3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 51px;
+}
+
+.header-list4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 300px;
+}
+
+.header-list5 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 51px;
+}
+
+.header-list6 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #757575;
+}
